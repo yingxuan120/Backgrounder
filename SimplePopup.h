@@ -3,7 +3,7 @@
  * Type: iPhone OS 2.x SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2008-10-08 21:59:10
+ * Last-modified: 2008-10-09 17:05:03
  */
 
 /**
@@ -53,6 +53,8 @@
 - (void)configure:(BOOL)configure requirePasscodeForActions:(BOOL)passcode;
 
 @end
+
+//______________________________________________________________________________
 
 void initSimplePopup();
 
