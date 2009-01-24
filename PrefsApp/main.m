@@ -3,7 +3,7 @@
  * Type: iPhone OS 2.x SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2009-01-24 18:35:11
+ * Last-modified: 2009-01-24 18:37:37
  */
 
 /**
@@ -43,13 +43,11 @@
 #import <Foundation/NSAutoreleasePool.h>
 #import <UIKit/UIKit.h>
 
-#import "Application.h"
-
 
 int main(int argc, char **argv)
 {
     NSAutoreleasePool *pool = [[NSAutoreleasePool alloc] init];
-    int ret = UIApplicationMain(argc, argv, @"SpringJumpsApplication", @"SpringJumpsApplication");
+    int ret = UIApplicationMain(argc, argv, @"Application", @"Application");
     [pool release];
     return ret;
 }
