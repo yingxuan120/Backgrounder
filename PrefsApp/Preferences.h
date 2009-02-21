@@ -3,7 +3,7 @@
  * Type: iPhone OS 2.x SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2009-02-10 19:52:03
+ * Last-modified: 2009-02-20 22:08:49
  */
 
 /**
@@ -57,6 +57,7 @@
     unsigned int invocationMethod;
     unsigned int feedbackType;
     NSArray *enabledApplications;
+    NSArray *blacklistedApplications;
 }
 
 @property(nonatomic) BOOL firstRun;
@@ -64,6 +65,7 @@
 @property(nonatomic) unsigned int invocationMethod;
 @property(nonatomic) unsigned int feedbackType;
 @property(nonatomic, retain) NSArray *enabledApplications;
+@property(nonatomic, retain) NSArray *blacklistedApplications;
 
 + (Preferences *)sharedInstance;
 
