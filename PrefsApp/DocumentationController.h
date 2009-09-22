@@ -3,7 +3,7 @@
  * Type: iPhone OS SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2009-09-22 13:11:50
+ * Last-modified: 2009-09-22 13:50:00
  */
 
 /**
@@ -43,18 +43,9 @@
 #import <UIKit/UIKit.h>
 
 
-@class NSString;
-
-@interface DocumentationController : UIViewController <UIWebViewDelegate>
+@interface DocumentationController : UITableViewController
 {
-    NSString *fileName;
-    UIWebView *webView;
 }
-
-- (id)initWithContentsOfFile:(NSString *)fileName title:(NSString *)title;
-
-- (void)loadLocalFile;
-- (void)loadRemoteFile;
 
 @end
 
