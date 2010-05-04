@@ -3,7 +3,7 @@
  * Type: iPhone OS SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2010-04-29 22:24:20
+ * Last-modified: 2010-05-04 12:47:09
  */
 
 /**
@@ -40,16 +40,7 @@
  */
 
 
-#define kFirstRun                @"firstRun"
-
-#define kGlobal                  @"global"
-#define kOverrides               @"overrides"
-
-#define kBackgroundingMethod     @"backgroundingMethod"
-#define kBadgeEnabled            @"badgeEnabled"
-#define kStatusBarIconEnabled    @"statusBarIconEnabled"
-#define kPersistent              @"persistent"
-#define kAlwaysEnabled           @"alwaysEnabled"
+#import "PreferenceKeys.h"
 
 
 @interface Preferences : NSUserDefaults
