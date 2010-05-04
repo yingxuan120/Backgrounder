@@ -3,7 +3,7 @@
  * Type: iPhone OS SpringBoard extension (MobileSubstrate-based)
  * Description: allow applications to run in the background
  * Author: Lance Fetters (aka. ashikase)
- * Last-modified: 2010-04-29 12:53:12
+ * Last-modified: 2010-04-29 13:33:40
  */
 
 /**
@@ -40,7 +40,10 @@
  */
 
 
-@interface OverridesController : UITableViewController
+#import "ApplicationPickerController.h"
+
+
+@interface OverridesController : UITableViewController <ApplicationPickerControllerDelegate>
 {
     NSArray *applications;
 }
